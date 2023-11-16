@@ -1,0 +1,1 @@
+Planning was erg lastig want niet iedereen was op school tegelijk, maar we hebben wel een WhatsApp groepsapp waar we veel hebben besproken hoe we het gingen aanpakken. We gingen meteen de rollen verdelen met wat ieder persoon moest gaan doen. 
