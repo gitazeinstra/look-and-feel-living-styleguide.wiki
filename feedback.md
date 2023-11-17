@@ -1,17 +1,17 @@
 ### Buttons:
 
-border radius erbij 
+border radius als voorbeeld laten zien.
 
-active/hover state laten zien
+active/hover state laten zien.
 
-border dikte
+border dikte laten zien.
 
-lettertypes van de knoppen.
+lettertypes van de knoppen laten zien.
 
 
 ### "Wat je zegt ook laten zien"
 
-voorbeelden gebruiken
+voorbeelden gebruiken in foto's
 
 bijv. kleurencombinaties --> geen wit op lichtgroen want slechte contrast.
 
@@ -21,7 +21,7 @@ kan je een website maken zonder extra dingen te vragen?
 
 wat heb ik dan nodig qua informatie?
 
-(alle benodigde informatie in de styleguide zetten voor een complete styleguide)
+Hiervoor moeten we dan alle benodigde informatie in de styleguide zetten voor een complete styleguide. Zodat zelfs iemand die niks weet van de huisstijl, met de styleguide een complete website kan maken met dezelfde huisstijl.
 
 
 
