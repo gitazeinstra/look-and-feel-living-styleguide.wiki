@@ -15,3 +15,5 @@ voorbeelden gebruiken
 
 bijv. kleurencombinaties --> geen wit op lichtgroen want slechte contrast.
 
+
+
